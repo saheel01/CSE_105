@@ -1,0 +1,5 @@
+[2026-06-15 10:00:00] INFO: Server started successfully.
+[2026-06-15 10:05:23] WARNING: High memory usage detected.
+[2026-06-15 10:12:11] ERROR: Database connection failed!
+[2026-06-15 10:15:45] INFO: User logged in successfully.
+[2026-06-15 10:22:02] ERROR: Failed to load user profile.
