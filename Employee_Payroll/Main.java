@@ -11,11 +11,11 @@ public class Main {
 
         staff.add(
                 new FullTime(
-                        "John", 50000));
+                        "Saheel", 50000));
 
         staff.add(
                 new Contractor(
-                        "Ram", 100, 200));
+                        "Ukesh", 100, 200));
 
         try (
                 BufferedWriter bw =
